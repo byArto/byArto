@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Hi, I'm byArto
 
-<!--
-**byArto/byArto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Beginner developer and content creation on YT and X, learning Python and backend development
+Previously worked with JavaScript dashboards and data visualization
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Tech stack
+- Python (async, Telegram bots, APIs)
+- JavaScript (dashboards)
+- Git & GitHub
+- Linux basics
+
+---
+
+🚀 Current project
+**Crypto Analytics Telegram Bot**  
+Market analytics: volatility, funding rate, sentiment, capital flow.
+
+🔗 https://github.com/byArto/crypto-analytics-bot
+
+---
+
+🎯 Focus
+Learning by building real projects and improving code quality step by step.
+
