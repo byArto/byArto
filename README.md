@@ -14,10 +14,7 @@ Previously worked with JavaScript dashboards and data visualization
 ---
 
 🚀 Current project
-**Crypto Analytics Telegram Bot**  
-Market analytics: volatility, funding rate, sentiment, capital flow.
-
-🔗 https://github.com/byArto/crypto-analytics-bot
+https://github.com/byArto/nft-portfolio-intelligence
 
 ---
 
