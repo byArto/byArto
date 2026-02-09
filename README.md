@@ -12,11 +12,7 @@ Previously worked with JavaScript dashboards and data visualization
 - Linux basics
 
 ---
-
-🚀 Current project
-https://github.com/byArto/nft-portfolio-intelligence
-
----
+\\
 
 🎯 Focus
 Learning by building real projects and improving code quality step by step.
